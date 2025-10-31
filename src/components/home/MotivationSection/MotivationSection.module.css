@@ -1,0 +1,96 @@
+.wrapper {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #f8f9ff;
+    /* padding: 80px 0; */
+}
+
+.cardContainer {
+    background-color: #ffffff;
+    border-radius: 24px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 70%;
+    max-width: 1200px;
+    padding: 60px 80px;
+    /* gap: 20px; */
+}
+
+/* LEFT SECTION */
+.leftSection {
+    flex: 1;
+}
+
+/* RIGHT SECTION */
+.container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background: #fff;
+    padding: 10rem 5rem 0rem 2rem;
+    border-radius: 20px;
+    box-shadow: 0 0 25px rgba(0, 0, 0, 0.08);
+    width: 380px;
+}
+
+.cardsRow {
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+    margin-bottom: 1rem;
+    width: 100%;
+}
+
+.card {
+    font-family: 'Poppins', sans-serif;
+    flex: 1;
+    color: #fff;
+    padding: 1rem;
+    border-radius: 12px;
+    font-size: 0.95rem;
+    font-weight: 500;
+    line-height: 1.4;
+    height: 130px;
+    display: flex;
+    align-items: center;
+}
+
+.redCard {
+    background-color: #e64c65;
+}
+
+.blueCard {
+    background-color: #3366ff;
+}
+
+/* 📱 Responsive Design */
+@media (max-width: 900px) {
+    .cardContainer {
+        flex-direction: column;
+    }
+
+    .rightSection {
+        width: 50%;
+    }
+
+    .card {
+        font-size: 0.85rem;
+        height: 140px;
+    }
+
+    .cardsRow {
+        display: flex;
+        gap: 1rem;
+        width: 75%;
+    }
+
+    .container {
+        padding: 10rem 2rem 0rem 2rem;
+        width: 450px;
+    }
+
+}

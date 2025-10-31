@@ -1,0 +1,26 @@
+.button {
+    width: 92%;
+    background-color: #3366ff;
+    text-align: center;
+    color: #fff;
+    border: none;
+    padding: 0.9rem;
+    border-radius: 10px;
+    font-size: 1rem;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-family: 'Poppins', sans-serif;
+    font-size: 0.95rem;
+    font-weight: 500;
+}
+
+@media (max-width: 900px) {
+
+    .button {
+        width: 70%;
+        color: #fff;
+        border: none;
+        padding: 0.9rem;
+    }
+}

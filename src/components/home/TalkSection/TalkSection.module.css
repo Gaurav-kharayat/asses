@@ -1,0 +1,83 @@
+.section {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15.6rem 14rem;
+    gap: 80px;
+    background-color: #fff;
+}
+
+.textContent {
+    flex: 1;
+}
+
+/* RIGHT CARD */
+.cardContainer {
+    flex: 1;
+    display: flex;
+    justify-content: space-between;
+    font-family: "Poppins", sans-serif;
+}
+
+.card {
+    background: #ffffff;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+    border-radius: 20px;
+    padding: 32px 40px;
+    width: 380px;
+}
+
+.cardTitle {
+    font-size: 14px;
+    color: #666;
+    margin-bottom: 24px;
+    font-weight: 500;
+    text-align: center;
+}
+
+.option {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 12px 0;
+    color: #111;
+    font-weight: 500;
+}
+
+.optionHighlight {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    background-color: #e8eeff;
+    border-radius: 10px;
+    padding: 24px 0px;
+    margin-top: 10px;
+    color: #111;
+    font-weight: 500;
+}
+
+.icon {
+    font-size: 18px;
+    color: #1c1c4d;
+}
+
+.galleryicon {
+    font-size: 30px;
+    color: #1c1c4d;
+}
+
+.button:hover {
+    background-color: #144cd1;
+}
+
+@media (max-width: 900px) {
+    .section {
+        flex-direction: column;
+        padding: 17rem 2.8rem;
+    }
+
+    .card {
+        width: 100%;
+    }
+
+}
